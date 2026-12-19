@@ -304,7 +304,13 @@ LIGHT_platform
 │       │      cluster_4.csv
 │       │      cluster_5.csv
 │       │      cluster_statistics.csv
-│       │      
+│       │
+│       ├─clustering_benchmark							— Benchmark of alternative clusterings (see its README.md)
+│       │      common.py								— Shared loaders
+│       │      01_pca64_kmeans.py ... 07_check_targets.py
+│       │      results/								— Original-dataset metrics and figures
+│       │      results_add/							— Extended-dataset metrics and figures
+│       │
 │       └─clusters-from-umap									— Reproduce the unsupervised results of the article
 │               cluster_0.csv
 │               cluster_1.csv

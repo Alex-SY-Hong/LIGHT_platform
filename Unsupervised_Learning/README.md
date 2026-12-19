@@ -143,6 +143,19 @@ Run:
 python umap2d-kmeans.py
 ```
 
+### In the unsupervised_learning/clustering_benchmark folder:
+
+Benchmarks two alternative clusterings (KMeans in PCA-64 space, HDBSCAN on the 2D UMAP coordinates) against the clustering above, on the original dataset and on the extended `_add` dataset. It uses the same unsupervised environment (scikit-learn >= 1.3 provides HDBSCAN; `04_prepare_add.py` additionally needs rdkit). The scripts import `common.py` from their own folder, so run them from inside it:
+
+```bash
+cd unsupervised_learning/clustering_benchmark
+python 01_pca64_kmeans.py
+python 02_hdbscan_umap2d.py
+python 03_evaluate.py
+```
+
+Run `04_prepare_add.py`, `05_benchmark_add.py`, `06_evaluate_add.py` for the extended dataset and `07_check_targets.py` to check that the LLM-screened formulas are still inside the candidate set. Outputs go to `results/` and `results_add/`; see `clustering_benchmark/README.md` for the full description.
+
 ### In the candidate_umap folder:
 
 - 1.all_AB_smiles2morgan.py
