@@ -342,10 +342,9 @@ LIGHT_platform
     │  ├─scripts/
     │  │  │  analyze_rigorous_v2.py						— Rigorous bias analysis (v2)
     │  │  │  fetch_material_frequencies.py				— Material frequency retrieval
-    │  │  │  run_popularity_bias_analysis.py
     │  ├─data/											— Frequencies, cached API data, formula materials
-    │  └─results/										— Analysis summaries and debias charts
-    │
+    │  └─results/										— Analysis summaries (JSON)
+
     ├─anti_analysis											— Anti-formula argument extraction
     │  │  __init__.py
     │  ├─analysis/
@@ -369,6 +368,14 @@ LIGHT_platform
     │  ├─data/											— Filtered anti-formula arguments
     │  └─results/											— Labels + multi-hot vectors + figures
     │
+    ├─prompt_sensitivity									— Prompt sensitivity (robustness) module
+    │  │  make_variants.py								— Build prompt variants from prompt.md
+    │  │  run_variants.py								— Resume-safe API runner (temperature 0)
+    │  │  analyze_sensitivity.py						— Winner/rank/drift metrics vs split-half noise
+    │  │  make_figures.py								— Three-panel summary figure
+    │  ├─variants/										— Generated prompt variant texts
+    │  └─results/										— Raw responses, metrics JSON, figure
+    │
     ├─reporting											— LaTeX report generation
     │  │  __init__.py
     │  │  generate_tex.py									— Chinese report
@@ -376,21 +383,12 @@ LIGHT_platform
     │
     ├─database/											— Formula-material reference data
     │
-    ├─visualization											— Visualization module
-    │  │  __init__.py
-    │  │  visualize_icc.py								— ICC heatmaps
-    │  │  visualize_cv.py								— CV comparison
-    │  │  visualize_entropy.py							— Entropy analysis
-    │  │  visualize_popularity_bias.py					— Popularity bias charts
-    │  │  visualize_debias_heatmap.py					— Debias heatmaps
-    │  │  visualize_formula_bias_impact.py				— Formula bias impact
-    │  │  plot_decision_flow.py							— Decision flow diagram
-    │  │  nature_figure_reliability_bias.py				— Nature-style reliability/bias figure
-    │  │  visualize_radar_nature.py						— Nature-style radar comparison
-    │  │  visualize_radar_by_model.py					— Per-model radar charts
-    │  │  visualize_utils.py + others					— Comparison/detail/ranking/results charts
+    ├─visualization										— Figure scripts
+    │  │  plot_decision_flow.py						— Decision flow figure (Fig. 1i, j)
+    │  │  nature_figure_reliability_bias.py			— Nature-style reliability/bias figure
     │
-    └─visualizations/										— Generated charts
+    └─visualizations/										— Generated figures
+       │  decision_flow.png
 ```
 
 ## Note

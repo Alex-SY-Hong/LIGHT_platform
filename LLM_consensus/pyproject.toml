@@ -24,6 +24,8 @@ scikit-learn = "^1.8.0"
 seaborn = "^0.13.2"
 matplotlib = "^3.10.8"
 requests = "^2.33.1"
+# Used by objection_labeling/scripts/label_dimensions.py (co-occurrence networks)
+networkx = "^3.6"
 
 
 [build-system]
