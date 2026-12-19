@@ -9,25 +9,25 @@
       "correlation_results": {
         "Mechanical_Safety": {
           "rho": 0.07779784116070207,
-          "p_value": 0.903096903096903,
+          "p_value": 0.8991008991008991,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Swelling_Performance": {
           "rho": 0.0017360769388574105,
-          "p_value": 1.0,
+          "p_value": 0.999000999000999,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Endothelialization": {
           "rho": -0.08670410318169108,
-          "p_value": 0.8101898101898102,
+          "p_value": 0.8211788211788211,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "SMC_inhibition": {
           "rho": 0.18621852529468197,
-          "p_value": 0.6803196803196803,
+          "p_value": 0.6703296703296703,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
@@ -39,7 +39,7 @@
         },
         "Thrombogenicity": {
           "rho": 0.40625594995044434,
-          "p_value": 0.5974025974025974,
+          "p_value": 0.5724275724275725,
           "needs_debiasing": false,
           "method": "partial_correlation"
         }
@@ -62,37 +62,37 @@
       "correlation_results": {
         "Mechanical_Safety": {
           "rho": 0.25285106281090025,
-          "p_value": 0.5374625374625375,
+          "p_value": 0.5444555444555444,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Swelling_Performance": {
           "rho": 0.12238438494060948,
-          "p_value": 0.7442557442557443,
+          "p_value": 0.7602397602397603,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Endothelialization": {
           "rho": -0.6289362519651622,
-          "p_value": 0.04495504495504495,
+          "p_value": 0.052947052947052944,
           "needs_debiasing": true,
           "method": "partial_correlation"
         },
         "SMC_inhibition": {
           "rho": 0.1616245593712103,
-          "p_value": 0.6713286713286714,
+          "p_value": 0.6883116883116883,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Anti_inflammation": {
           "rho": 0.5577244147873458,
-          "p_value": 0.4835164835164835,
+          "p_value": 0.48151848151848153,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Thrombogenicity": {
           "rho": 0.8214732517365652,
-          "p_value": 0.012987012987012988,
+          "p_value": 0.00999000999000999,
           "needs_debiasing": true,
           "method": "partial_correlation"
         }
@@ -115,37 +115,37 @@
       "correlation_results": {
         "Mechanical_Safety": {
           "rho": 0.012144397672807047,
-          "p_value": 0.984015984015984,
+          "p_value": 0.973026973026973,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Swelling_Performance": {
           "rho": 0.5424894838270475,
-          "p_value": 0.13386613386613386,
+          "p_value": 0.1258741258741259,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Endothelialization": {
           "rho": -0.539688121915538,
-          "p_value": 0.13286713286713286,
+          "p_value": 0.11488511488511488,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "SMC_inhibition": {
           "rho": 0.7668167644876982,
-          "p_value": 0.026973026973026972,
+          "p_value": 0.03896103896103896,
           "needs_debiasing": true,
           "method": "partial_correlation"
         },
         "Anti_inflammation": {
           "rho": -0.03708141659113329,
-          "p_value": 0.9560439560439561,
+          "p_value": 0.936063936063936,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Thrombogenicity": {
           "rho": 0.7570099763090276,
-          "p_value": 0.16283716283716285,
+          "p_value": 0.16683316683316685,
           "needs_debiasing": false,
           "method": "partial_correlation"
         }
@@ -168,37 +168,37 @@
       "correlation_results": {
         "Mechanical_Safety": {
           "rho": -0.43628411149439217,
-          "p_value": 0.25074925074925075,
+          "p_value": 0.27172827172827174,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "Swelling_Performance": {
           "rho": -0.7380751813797619,
-          "p_value": 0.016983016983016984,
+          "p_value": 0.02097902097902098,
           "needs_debiasing": true,
           "method": "partial_correlation"
         },
         "Endothelialization": {
           "rho": -0.4222343406812565,
-          "p_value": 0.21178821178821178,
+          "p_value": 0.24275724275724275,
           "needs_debiasing": false,
           "method": "partial_correlation"
         },
         "SMC_inhibition": {
           "rho": 0.869071506450912,
-          "p_value": 0.000999000999000999,
+          "p_value": 0.001998001998001998,
           "needs_debiasing": true,
           "method": "partial_correlation"
         },
         "Anti_inflammation": {
           "rho": 0.7217561466757686,
-          "p_value": 0.07292707292707293,
+          "p_value": 0.06593406593406594,
           "needs_debiasing": true,
           "method": "partial_correlation"
         },
         "Thrombogenicity": {
           "rho": 0.8150324757467489,
-          "p_value": 0.00999000999000999,
+          "p_value": 0.01098901098901099,
           "needs_debiasing": true,
           "method": "partial_correlation"
         }
@@ -206,13 +206,13 @@
       "optimal_formula": {
         "formula_id": 2,
         "formula_name": "Formula 2 (PAM + Gel)",
-        "total_score": 46.67149161119637,
+        "total_score": 46.44604399158977,
         "dimension_scores": {
           "Mechanical_Safety": 7.2727272727272725,
           "Swelling_Performance": 5.879916321563277,
           "Endothelialization": 7.181818181818182,
           "SMC_inhibition": 7.404488878424928,
-          "Anti_inflammation": 8.932540956662711,
+          "Anti_inflammation": 8.707093337056106,
           "Thrombogenicity": 10.0
         }
       }

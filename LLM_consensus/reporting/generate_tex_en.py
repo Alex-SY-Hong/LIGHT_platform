@@ -562,8 +562,6 @@ Koo TK, Li JD.
 
 """
 
-        return section_content
-
     def generate_document_end(self) -> str:
         """Generate document ending"""
         return r"""\end{document}"""

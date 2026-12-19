@@ -5,9 +5,9 @@
     "Swelling_Performance_debiased":5.5326960475,
     "Endothelialization_debiased":9.0,
     "SMC_inhibition_debiased":5.456848651,
-    "Anti_inflammation_debiased":7.2504032476,
-    "Thrombogenicity_debiased":5.1655666715,
-    "Total_Score_debiased":36.9509691631
+    "Anti_inflammation_debiased":7.23831599,
+    "Thrombogenicity_debiased":5.1588176152,
+    "Total_Score_debiased":36.9321328491
   },
   {
     "Formula":2,
@@ -15,9 +15,9 @@
     "Swelling_Performance_debiased":5.8799163216,
     "Endothelialization_debiased":7.1818181818,
     "SMC_inhibition_debiased":7.4044888784,
-    "Anti_inflammation_debiased":8.9325409567,
+    "Anti_inflammation_debiased":8.7070933371,
     "Thrombogenicity_debiased":10.0,
-    "Total_Score_debiased":46.6714916112
+    "Total_Score_debiased":46.4460439916
   },
   {
     "Formula":3,
@@ -25,9 +25,9 @@
     "Swelling_Performance_debiased":6.2599687747,
     "Endothelialization_debiased":7.7272727273,
     "SMC_inhibition_debiased":6.9113941056,
-    "Anti_inflammation_debiased":5.2504032476,
-    "Thrombogenicity_debiased":3.8928393988,
-    "Total_Score_debiased":35.5873327994
+    "Anti_inflammation_debiased":5.23831599,
+    "Thrombogenicity_debiased":3.8860903425,
+    "Total_Score_debiased":35.5684964855
   },
   {
     "Formula":4,
@@ -35,9 +35,9 @@
     "Swelling_Performance_debiased":8.626940702,
     "Endothelialization_debiased":8.2727272727,
     "SMC_inhibition_debiased":5.9125632125,
-    "Anti_inflammation_debiased":6.418515587,
-    "Thrombogenicity_debiased":4.6298707264,
-    "Total_Score_debiased":42.1333447733
+    "Anti_inflammation_debiased":6.5756019249,
+    "Thrombogenicity_debiased":4.4498750919,
+    "Total_Score_debiased":42.1104354768
   },
   {
     "Formula":5,
@@ -45,9 +45,9 @@
     "Swelling_Performance_debiased":5.4783499296,
     "Endothelialization_debiased":5.7272727273,
     "SMC_inhibition_debiased":6.4646445975,
-    "Anti_inflammation_debiased":6.1281918343,
-    "Thrombogenicity_debiased":6.1462585745,
-    "Total_Score_debiased":34.9447176631
+    "Anti_inflammation_debiased":6.3044700578,
+    "Thrombogenicity_debiased":5.9466089953,
+    "Total_Score_debiased":34.9213463074
   },
   {
     "Formula":6,
@@ -55,9 +55,9 @@
     "Swelling_Performance_debiased":4.987241502,
     "Endothelialization_debiased":6.0,
     "SMC_inhibition_debiased":5.456848651,
-    "Anti_inflammation_debiased":5.9776759749,
-    "Thrombogenicity_debiased":6.8928393988,
-    "Total_Score_debiased":32.5873327994
+    "Anti_inflammation_debiased":5.9655887173,
+    "Thrombogenicity_debiased":6.8860903425,
+    "Total_Score_debiased":32.5684964855
   },
   {
     "Formula":7,
@@ -65,9 +65,9 @@
     "Swelling_Performance_debiased":4.8054233202,
     "Endothelialization_debiased":6.0,
     "SMC_inhibition_debiased":5.456848651,
-    "Anti_inflammation_debiased":4.5231305203,
-    "Thrombogenicity_debiased":3.8928393988,
-    "Total_Score_debiased":30.2236964358
+    "Anti_inflammation_debiased":4.5110432627,
+    "Thrombogenicity_debiased":3.8860903425,
+    "Total_Score_debiased":30.2048601218
   },
   {
     "Formula":8,
@@ -75,9 +75,9 @@
     "Swelling_Performance_debiased":7.2599687747,
     "Endothelialization_debiased":7.4545454545,
     "SMC_inhibition_debiased":5.456848651,
-    "Anti_inflammation_debiased":5.4322214294,
-    "Thrombogenicity_debiased":7.8928393988,
-    "Total_Score_debiased":41.4964237085
+    "Anti_inflammation_debiased":5.4201341718,
+    "Thrombogenicity_debiased":7.8860903425,
+    "Total_Score_debiased":41.4775873946
   },
   {
     "Formula":9,
@@ -85,9 +85,9 @@
     "Swelling_Performance_debiased":8.9003236872,
     "Endothelialization_debiased":3.0,
     "SMC_inhibition_debiased":6.8955068834,
-    "Anti_inflammation_debiased":5.7512995096,
-    "Thrombogenicity_debiased":6.3356451874,
-    "Total_Score_debiased":39.6100479949
+    "Anti_inflammation_debiased":5.8803775715,
+    "Thrombogenicity_debiased":6.1843321494,
+    "Total_Score_debiased":39.5878130188
   },
   {
     "Formula":10,
@@ -95,8 +95,8 @@
     "Swelling_Performance_debiased":5.0238044751,
     "Endothelialization_debiased":2.7272727273,
     "SMC_inhibition_debiased":6.7373718702,
-    "Anti_inflammation_debiased":5.0372827434,
-    "Thrombogenicity_debiased":6.1462585745,
-    "Total_Score_debiased":31.2174449358
+    "Anti_inflammation_debiased":5.2135609669,
+    "Thrombogenicity_debiased":5.9466089953,
+    "Total_Score_debiased":31.1940735801
   }
 ]

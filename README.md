@@ -107,7 +107,7 @@ LIGHT_platform
 │  │  Agent_unsupervised.py							— Automated Unsupervised pipline
 │  │  Agent_workflow.py								— Main workflow of LIGHT_platform
 │  │  Selection_API.py								— API used for Selection 
-│  │  Selection_pipeline.py							— Automated Selection pipeline
+│  │  Selection_pipeline_RDKit.py							— Automated Selection pipeline
 │  │  Supervised_pipline.py							— Automated Supervised pipline
 │  │  README.md
 │  │  __init__.py

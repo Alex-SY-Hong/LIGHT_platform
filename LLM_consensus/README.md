@@ -110,8 +110,6 @@ LLM_consensus/
 ├── llm_concensus.py                # LLM API calling script (reads prompt.md)
 ├── run_pipeline.py                 # One-click run script
 ├── prompt.md                       # Prompt template sent to the LLM
-├── fix_quotes.py                   # Quote fixing utility
-├── test_optimal_formula.py         # Optimal formula test
 │
 ├── extracted_data.json             # Extracted LLM decision data
 ├── reliability_analysis_results.json  # Reliability analysis results
