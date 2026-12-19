@@ -269,7 +269,7 @@ def run_selection_pipeline(base_dir: Path) -> None:
 
     print("\n=== [Task] Running Agent Selection Pipeline ===")
     agent_dir = base_dir / "Agent"
-    selection_script = agent_dir / "Selection_pipeline.py"
+    selection_script = agent_dir / "Selection_pipeline_RDKit.py"
     
     if not selection_script.exists():
         print(f"❌ Agent script not found: {selection_script}")
