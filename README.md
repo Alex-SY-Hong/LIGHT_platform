@@ -401,6 +401,13 @@ LIGHT_platform
 This codebase was developed and tested on Linux or Windows systems.  
 A standard workstation with an NVIDIA GPU (supporting CUDA 11.6) is recommended for model training.
 
+* Estimated time of environment installation: ~30-60 min, dependent on internet connection status. 
+* Estimated time of reproduction: ~1h if conducting the grid search in `regression_main.py`, ~10 minutes without it. 
+Neither estimate includes the time needed to call LLMs and get their responses.
+* Note on commercial LLMs: since providers have taken down some of the models we used, you may
+have to substitute them for more up-to-date ones in reproducing, and please expect different results.
+Analyzing our received answers is not affected, however, as they are uploaded to this repo.
+* Note on system: The time estimate was conducted on a Windows machine( `Windows 10 Version 22H2 (OS Build 19045.6456)` with Nvidia Quadro T1000 GPU).
 
 ## About
 Developed by:
